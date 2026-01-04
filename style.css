@@ -1,0 +1,148 @@
+/* Osnovne postavke za Tamni Mod */
+body {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    line-height: 1.7;
+    margin: 0;
+    color: #e0e0e0; /* Svijetlo siva slova za ugodnije čitanje */
+    background-color: #0f0f0f; /* Skoro crna pozadina */
+}
+
+/* Navigacija */
+nav {
+    background: #1a1a1a;
+    padding: 20px 0;
+    border-bottom: 1px solid #333;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.nav-container {
+    max-width: 1000px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: 900;
+    letter-spacing: -1px;
+    color: #ffffff;
+}
+
+.logo span {
+    color: #e63946; /* Crveni detalj */
+}
+
+.links a {
+    text-decoration: none;
+    color: #bbb;
+    margin-left: 25px;
+    font-weight: 500;
+    font-size: 0.95rem;
+    transition: color 0.3s;
+}
+
+.links a:hover {
+    color: #e63946;
+}
+
+/* Header */
+header {
+    text-align: center;
+    padding: 100px 20px;
+    background: linear-gradient(180deg, #1a1a1a 0%, #0f0f0f 100%);
+    margin-bottom: 40px;
+}
+
+header h1 {
+    font-size: 3.5rem;
+    margin: 0;
+    color: #ffffff;
+}
+
+header p {
+    color: #888;
+    font-size: 1.2rem;
+    max-width: 600px;
+    margin: 10px auto;
+}
+
+/* Glavni sadržaj */
+main {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.section-title {
+    font-size: 1.6rem;
+    border-left: 4px solid #e63946;
+    padding-left: 15px;
+    margin-bottom: 30px;
+    color: #ffffff;
+}
+
+/* Članci (Kartice) */
+article {
+    background: #1a1a1a;
+    border-radius: 12px;
+    border: 1px solid #2a2a2a;
+    transition: transform 0.3s, border-color 0.3s;
+}
+
+article:hover {
+    border-color: #444;
+    transform: translateY(-5px);
+}
+
+.main-article {
+    padding: 40px;
+    margin-bottom: 50px;
+    background: linear-gradient(145deg, #1a1a1a, #222);
+}
+
+.card {
+    padding: 25px;
+    margin-bottom: 30px;
+}
+
+/* Grid za dvije kolone */
+.grid-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+@media (max-width: 768px) {
+    .grid-container { grid-template-columns: 1fr; }
+}
+
+h3 {
+    font-size: 1.4rem;
+    margin-top: 0;
+    color: #ffffff;
+}
+
+p {
+    color: #aaa;
+}
+
+.read-more {
+    color: #e63946;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 0.9rem;
+}
+
+footer {
+    text-align: center;
+    padding: 60px 0;
+    color: #555;
+    font-size: 0.9rem;
+    border-top: 1px solid #222;
+    margin-top: 60px;
+}
